@@ -1,9 +1,5 @@
 [
   {
-    "listing": "/downloads/index.html",
-    "items": []
-  },
-  {
     "listing": "/blog/index.html",
     "items": [
       "/blog/nwav54/index.html",
@@ -138,5 +134,9 @@
       "/blog/linguistic-atlas-of-the-pacific-northwest/index.html",
       "/blog/ads-meeting/index.html"
     ]
+  },
+  {
+    "listing": "/downloads/index.html",
+    "items": []
   }
 ]
