@@ -20,23 +20,29 @@ I don't like it when people say they don't have an accent, however, my pronuncia
 
 ## Vowels
 
-Here is a general look at my monophthongs. This comes from a recording of me reading a bunch of real and nonce words where the vowel is flanked by coronals, so there is some co-articulatory effect here. 
+Here is a look at my monophthongs. This comes from reading some wordlists, reading passages, and in general talking to myself in my office for like 45 minutes. It was automatically transcribed using Whisper and forced aligned using the Montreal Forced Aligner with formants extracted using new-fave, all via [VoxHumana](https://stanley.byu.edu/VoxHumana/). The data was then plotted using [Pipeline](https://stanley.byu.edu/pipeline/).
 
-[You can access this dataset with my [joeysvowels](https://joeystanley.github.io/joeysvowels/) package.]{.aside} 
+[You can access this dataset and other samples of my own vowel formants with my [joeysvowels](https://joeystanley.github.io/joeysvowels/) package.]{.aside}
 
-![](midpoints.png)
+![](monophthongs.png)
 
 As far as I can tell, I don't have really any indication of any of the chain shifts that a lot of sociolinguists are studying. Even though I grew up in the St. Louis Corridor, I don't have the Northern Cities Shift. I also don't have the Low-Back-Merger or the Low-Back-Merger Shift.
 
+Here is a plot of my vowel trajectories, which includes <sc>price</sc>, <sc>mouth</sc>, <sc>choice</sc>, and <sc>nurse</sc>. 
+
+![](trajectories.png)
+
 ### My low back vowels
 
-My <sc>lot</sc> and <sc>thought</sc> vowels are rather close phonetically but are firmly not merged phonologically. <sc>Lot</sc> is slightly fronter and unrounded while <sc>thought</sc> is slightly backer and rounded. They are very close to what [Jonathan Dowse transcribes](https://jbdowse.com/ipa) as \[ɐ̞\] and \[ɒ̈\].
+My <sc>lot</sc> and <sc>thought</sc> vowels are rather close phonetically but are firmly not merged phonologically. <sc>Lot</sc> is slightly fronter and unrounded while <sc>thought</sc> is slightly backer and rounded. They are very close to what [Jonathan Dowse transcribes](https://jbdowse.com/ipa) as \[ɐ̞\] and \[ɒ̈\]. In the data plotted above,^[Granted, there are some issues in how the CMU dictionary classifies words in <sc>lot</sc> and <sc>thought</sc>, so I think the separation may in fact be greater.] the Pillai score for my two vowels is 0.198. With the amount of data shown there (235 tokens), a Pillai score less than 0.023 would be indicative of a merger.
 
 You can read a fairly comprehensive list of words that I classify as <sc>lot</sc> and <sc>thought</sc> in Appendix C (pg. 209) of my [dissertation](/downloads/200417-dissertation-revised.pdf), reproduced in a blog post [here](/blog/my-cot-caught-distribution). On page 161, I explain that I have a clear intuition about which words are classified into which lexical set, though admittedly a few like *probably*, *prom*, *mom*, *bronco*, and *pond* could go either way.
 
 Like many Americans with the distinction, *dog* is <sc>thought</sc>, as are many other pre-/ɡ/ words. However, there are a few exceptions, like *cog*, which has an especially fronted vowel quality. Also, the name *Og*, as in the author Og Mandino, which is short for *Augustine*, bothers me because *Og* is clearly <sc>lot</sc> while *Augustine* is <sc>thought</sc>.
 
-Prelaterally, I have a conditioned merger, which is best described in [Aaron Dinkin's (2016) JEngL paper](https://doi.org/10.1177/0075424216634795). [Aaron's paper is based in Upstate New York, close to where my dad is from and I have confirmed that my dad has this too. It's very possible that I got this from him. But then again, attestation in New York does not mean it's *not* attested elsewhere. It very well could be more widespread. I'd have to test kids I went to school with to see if they also have it.]{.aside} Historical <sc>lot</sc> words are indeed <sc>lot</sc> for me if the vowel is in an open syllable and the following lateral is the onset of the following syllable, as in *collar*, *dollar*, *anthropology*, *ollie*, and *trolley*. In fact, I have a rather fronted vowel, fronter than my <sc>lot</sc> normally is. However, historical <sc>lot</sc> words are merged with <sc>thought</sc> if the lateral is tautosyllabic, as in *golf*, *dolphin*, *volume*, and *doll*. Thus, words like *doll* & *hall* rhyme, while *hollar* & *hauler* and *collar* & *caller* do not. You can hear me pronounce these words in the video in [this tweet](https://twitter.com/joey_stan/status/1440022805039353856?s=20&t=RLBVBLgh7rnp0TMTUqnObg).
+Prelaterally, I have a conditioned merger, which is best described in [Aaron Dinkin's (2016) JEngL paper](https://doi.org/10.1177/0075424216634795). [Aaron's paper is based in Upstate New York, close to where my dad is from and I have confirmed that my dad has this too. It's very possible that I got this from him. But then again, attestation in New York does not mean it's *not* attested elsewhere. It very well could be more widespread. I'd have to test kids I went to school with to see if they also have it.]{.aside} Historical <sc>lot</sc> words are indeed <sc>lot</sc> for me if the vowel is in an open syllable and the following lateral is the onset of the following syllable, as in *collar*, *dollar*, *anthropology*, *ollie*, and *trolley*. In fact, I have a rather fronted vowel, fronter than my <sc>lot</sc> normally is. However, historical <sc>lot</sc> words are merged with <sc>thought</sc> if the lateral is tautosyllabic, as in *golf*, *dolphin*, *volume*, and *doll*. Thus, words like *doll* & *hall* rhyme, while *hollar* & *hauler* and *collar* & *caller* do not. You can hear me pronounce these words in the video in [this tweet](https://twitter.com/joey_stan/status/1440022805039353856?s=20&t=RLBVBLgh7rnp0TMTUqnObg). This figure below shows these prelateral vowels (not separated by syllable structure).
+
+![](golf-fault.png)
 
 As is typical of American English, <sc>cloth</sc> is indistinguishable from my <sc>thought</sc>. The exception of course is in prerhotic <sc>cloth</sc>, like *horrible*, *forest*, and *orange*, which is merged with my already-merged <sc>north</sc> and <sc>force</sc> vowels. Similarly, the <sc>palm</sc> set (and any "Foreign *a*" words; [Boberg 2009](https://doi.org/10.1017/S0954394509990172)) mostly fits in with my <sc>lot</sc>. Except, ironically, *palm* itself (as well as *psalm*, *qualm*, and *alms*), because of that /l/, which makes it part of <sc>thought</sc>.
 
@@ -63,6 +69,10 @@ I raise /æ/ before nasals (i.e. the nasal short-*a* system). Before /n/ and /m/
 
 As I point out on [page 74 of my dissertation](/downloads/200417-dissertation-revised.pdf), there are very few words with /ɛŋ/. A nearly complete list, as far as I know, is *length*, *lengthen*, *strength*, *strengthen*, *penguin*, *dengue*, and *Bengal (tiger)*. For what it's worth, those vowels are the same as /æŋ/, so that *bang* and the first syllable of *Bengal* are the same for me.
 
+This figure shows my preobstruent, pre-/n,m/ and pre-/ŋ/ allophones for the front three lax vowels.
+
+![](prenasal-front-lax.png)
+
 ### *beg*-raising
 
 As I explain on page 400 of [my 2022 *American Speech* paper on prevelar raising](http://doi.org/10.1215/00031283-9308384), I raise historic (or perhaps underlying) /ɛɡ/ to something like \[eɪɡ\] such that *beg*, *egg*, *leg*, and *Greg* all rhyme with *vague*. It happens in open syllables like in *legacy*, *negative*, and *megaphone*. It occurs in some infrequent words like *renege*. I've also got it when the vowel has secondary stress, like in *Winnipeg*, *stegosaurus*, and *nutmeg*.
@@ -85,7 +95,11 @@ As for a possible third one, I have some \[ʊ\]-like vowel in words like *succes
 
 ### Prelaterals
 
-I have lost the ability to intuit what's going on with my back vowels before laterals, but I'll explain what I think I have. I know I merge /ʊl/ with /ol/, so that *pull* and *pole* are homophonous. However, it's the /ʌl/ class that is really tricky for me. When it's in a closed syllable, like in *hull*, *dull*, *cull*, and *mulch*, I'm pretty sure I at least *had* it merged with /ol/. However, I've looked at the list of words so much and I've thought about this enough that I pretty much know all the words that fall into this category without thinking (at least the one-syllable words) and I apparently want to unmerge them, so now you'll be hard pressed to find me saying *hull* the same as *hole*, even in casual situations. Words like *culture*, *result*, *vulnerable*, *multiple*, and *ultimately*, I have no idea what I do.
+I have lost the ability to intuit what's going on with my back vowels before laterals, but I'll explain what I think I have. I know I merge /ʊl/ with /ol/, so that *pull* and *pole* are homophonous. However, it's the /ʌl/ class that is really tricky for me. When it's in a closed syllable, like in *hull*, *dull*, *cull*, and *mulch*, I'm pretty sure I at least *had* it merged with /ol/. However, I've looked at the list of words so much and I've thought about this enough that I pretty much know all the words that fall into this category without thinking (at least the one-syllable words) and I apparently want to unmerge them, so now you'll be hard pressed to find me saying *hull* the same as *hole*, even in casual situations. Words like *culture*, *result*, *vulnerable*, *multiple*, and *ultimately*, I have no idea what I do. 
+
+This figure shows my distribution. It's a bit of a mess, but it shows that the vowels are all pretty close to each other.
+
+![](prelateral-back.png)
 
 In fact, it was this homophony that got me interested in prelaterals in the first place! There is a small town near the University of Georgia named *Hull*, and I had to go there for something. I thought to myself over and over as a I drove there, "Wait, is this pronounced like *Hole*?" I never did really figure out what I did.
 
